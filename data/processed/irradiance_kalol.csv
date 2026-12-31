@@ -183,4 +183,5 @@ date,ghi_kwh_m2,ghi_mj_m2,sunshine_hours,temp_max_c,precipitation_mm,cloud_cover
 2026-12-27,4.4389,15.98,10.054,23.8,0.0,0,open-meteo-archive
 2026-12-28,4.4222,15.92,10.046,25.0,0.0,0,open-meteo-archive
 2026-12-29,4.3222,15.56,10.038,25.7,0.0,21,open-meteo-archive
-2026-12-30,4.3222,15.56,9.956,24.2,0.0,38,open-meteo-archive
+2026-12-30,4.3111,15.52,9.868,24.2,0.0,41,open-meteo-archive
+2026-12-31,4.0444,14.56,9.945,25.4,0.0,57,open-meteo-archive
